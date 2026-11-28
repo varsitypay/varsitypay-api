@@ -1,0 +1,3 @@
+# testnet identities only, never commit, never mainnet
+data/
+node_modules/

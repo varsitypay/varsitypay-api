@@ -1,0 +1,1 @@
+{"description":"VarsityPay backend API (Phase 2): food orders, vendors, users, connected to the Phase 1 Soroban escrow on Stellar testnet.","engines":{"node":">=20"},"main":"src/index.js","name":"varsitypay-api","scripts":{"start":"node src/index.js","test":"node --test test/test.js","test:live":"RUN_LIVE=1 node --test test/test.js"},"type":"module","version":"0.1.0"}
